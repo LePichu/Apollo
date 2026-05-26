@@ -1,0 +1,23 @@
+[package]
+name = "apollo-stub"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "apollo-stub"
+path = "src/main.rs"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rand = "0.8"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+clap = { version = "4", features = ["derive"] }
+futures = "0.3"
+
+apollo-common = { path = "../apollo-common" }
+tokio-tungstenite = "0.21"
+http = "1"

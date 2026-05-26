@@ -1,0 +1,39 @@
+{
+	"compilerOptions": {
+		"composite": true,
+		"skipLibCheck": true,
+		"jsx": "preserve",
+		"jsxImportSource": "solid-js",
+		"types": [
+			"vite/client"
+		],
+		"module": "ESNext",
+		"moduleResolution": "bundler",
+		"target": "ESNext",
+		"strict": true,
+		"noEmit": true,
+		"allowArbitraryExtensions": true,
+		"isolatedModules": true,
+		"paths": {
+			"~/*": [
+				"./*"
+			],
+			"@apollo/ui": [
+				"../apollo-ui/src/lib/index.tsx"
+			],
+			"@apollo/ui/*": [
+				"../apollo-ui/*"
+			]
+		}
+	},
+	"include": [
+		"src",
+		"components",
+		"lib"
+	],
+	"references": [
+		{
+			"path": "../apollo-ui"
+		}
+	]
+}

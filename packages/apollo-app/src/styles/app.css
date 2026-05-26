@@ -1,0 +1,45 @@
+@import "@apollo/ui/styles";
+@source "../../apollo-ui/src/lib";
+
+@theme {
+	--font-sans: "IBM Plex Sans", sans-serif;
+	--font-mono: "IBM Plex Mono", monospace;
+	--font-serif: "IBM Plex Serif", serif;
+
+	/* Surface */
+	--color-layer-01: var(--cds-layer-01);
+	--color-layer-02: var(--cds-layer-02);
+	--color-layer-03: var(--cds-layer-03);
+	--color-bg: var(--cds-background);
+	--color-field: var(--cds-field-01);
+	--color-highlight: var(--cds-highlight);
+
+	/* Border */
+	--color-border-subtle: var(--cds-border-subtle-01);
+	--color-border-subtle-0: var(--cds-border-subtle-00);
+	--color-border-strong: var(--cds-border-strong-01);
+	--color-border-disabled: var(--cds-border-disabled);
+
+	/* Text */
+	--color-text-primary: var(--cds-text-primary);
+	--color-text-secondary: var(--cds-text-secondary);
+	--color-text-helper: var(--cds-text-helper);
+	--color-text-on-color: var(--cds-text-on-color);
+	--color-text-error: var(--cds-text-error);
+
+	/* Interactive / semantic */
+	--color-interactive: var(--cds-interactive);
+	--color-success: var(--cds-support-success);
+	--color-warning: var(--cds-support-warning);
+	--color-danger: var(--cds-support-error);
+	--color-focus: var(--cds-focus);
+
+	/* Notification backgrounds */
+	--color-notif-error-bg: var(--cds-notification-error-background);
+	--color-notif-warning-bg: var(--cds-notification-warning-background);
+}
+
+:focus-visible {
+	outline: 2px solid var(--cds-focus);
+	outline-offset: 2px;
+}

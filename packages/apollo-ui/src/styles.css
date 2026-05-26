@@ -1,0 +1,150 @@
+@import "tailwindcss";
+
+@import "@fontsource/ibm-plex-sans/100.css";
+@import "@fontsource/ibm-plex-sans/200.css";
+@import "@fontsource/ibm-plex-sans/300.css";
+@import "@fontsource/ibm-plex-sans/400.css";
+@import "@fontsource/ibm-plex-sans/500.css";
+@import "@fontsource/ibm-plex-sans/600.css";
+@import "@fontsource/ibm-plex-sans/700.css";
+@import "@fontsource/ibm-plex-mono/100.css";
+@import "@fontsource/ibm-plex-mono/200.css";
+@import "@fontsource/ibm-plex-mono/300.css";
+@import "@fontsource/ibm-plex-mono/400.css";
+@import "@fontsource/ibm-plex-mono/500.css";
+@import "@fontsource/ibm-plex-mono/600.css";
+@import "@fontsource/ibm-plex-mono/700.css";
+@import "@fontsource/ibm-plex-serif/100.css";
+@import "@fontsource/ibm-plex-serif/200.css";
+@import "@fontsource/ibm-plex-serif/300.css";
+@import "@fontsource/ibm-plex-serif/400.css";
+@import "@fontsource/ibm-plex-serif/500.css";
+@import "@fontsource/ibm-plex-serif/600.css";
+@import "@fontsource/ibm-plex-serif/700.css";
+@import "@fontsource/lora/400.css";
+@import "@fontsource/lora/500.css";
+@import "@fontsource/lora/600.css";
+@import "@fontsource/lora/700.css";
+
+:root {
+	--cds-background: #ffffff;
+	--cds-background-hover: rgba(141, 141, 141, 0.12);
+	--cds-background-active: rgba(141, 141, 141, 0.5);
+	--cds-background-selected: rgba(141, 141, 141, 0.2);
+	--cds-layer-01: #f4f4f4;
+	--cds-layer-02: #ffffff;
+	--cds-layer-03: #f4f4f4;
+	--cds-layer-hover-01: #e8e8e8;
+	--cds-layer-hover-02: #e8e8e8;
+	--cds-layer-hover-03: #e8e8e8;
+	--cds-field-01: #f4f4f4;
+	--cds-field-02: #ffffff;
+	--cds-field-03: #f4f4f4;
+	--cds-field-hover-01: #e8e8e8;
+	--cds-border-interactive: #0f62fe;
+	--cds-border-subtle-00: #e0e0e0;
+	--cds-border-subtle-01: #c6c6c6;
+	--cds-border-strong-01: #8d8d8d;
+	--cds-border-disabled: #c6c6c6;
+	--cds-text-primary: #161616;
+	--cds-text-secondary: #525252;
+	--cds-text-placeholder: #a8a8a8;
+	--cds-text-helper: #6f6f6f;
+	--cds-text-error: #da1e28;
+	--cds-text-on-color: #ffffff;
+	--cds-text-inverse: #ffffff;
+	--cds-text-disabled: rgba(22, 22, 22, 0.25);
+	--cds-icon-primary: #161616;
+	--cds-icon-secondary: #525252;
+	--cds-icon-on-color: #ffffff;
+	--cds-icon-inverse: #ffffff;
+	--cds-icon-disabled: rgba(22, 22, 22, 0.25);
+	--cds-interactive: #0f62fe;
+	--cds-focus: #0f62fe;
+	--cds-focus-inset: #ffffff;
+	--cds-highlight: #d0e2ff;
+	--cds-overlay: rgba(22, 22, 22, 0.5);
+	--cds-toggle-off: #8d8d8d;
+	--cds-support-error: #da1e28;
+	--cds-support-success: #24a148;
+	--cds-support-warning: #f1c21b;
+	--cds-support-info: #0043ce;
+	--cds-button-primary: #0f62fe;
+	--cds-button-primary-hover: #0353e9;
+	--cds-button-primary-active: #002d9c;
+	--cds-button-secondary: #393939;
+	--cds-button-secondary-hover: #474747;
+	--cds-button-danger-primary: #da1e28;
+	--cds-button-danger-hover: #b81922;
+	--cds-button-danger-active: #750e13;
+	--cds-button-disabled: #c6c6c6;
+	--cds-link-primary: #0f62fe;
+	--cds-link-primary-hover: #0043ce;
+	--cds-link-visited: #8a3ffc;
+}
+
+@layer base {
+	*,
+	*::before,
+	*::after {
+		box-sizing: border-box;
+	}
+
+	html {
+		-webkit-font-smoothing: antialiased;
+	}
+
+	body {
+		font-family: "IBM Plex Sans", sans-serif;
+		font-size: 0.875rem;
+		background-color: var(--cds-background);
+		color: var(--cds-text-primary);
+		min-height: 100dvh;
+	}
+
+	code,
+	pre,
+	kbd {
+		font-family: "IBM Plex Mono", monospace;
+	}
+}
+
+@keyframes corvu-expand {
+	from {
+		height: 0px;
+	}
+	to {
+		height: var(--corvu-disclosure-content-height);
+	}
+}
+
+@keyframes corvu-collapse {
+	from {
+		height: var(--corvu-disclosure-content-height);
+	}
+	to {
+		height: 0px;
+	}
+}
+
+@keyframes tooltip-in {
+	from {
+		opacity: 0;
+		transform: scale(0.94) translateY(2px);
+	}
+	to {
+		opacity: 1;
+		transform: scale(1) translateY(0);
+	}
+}
+
+@keyframes tooltip-out {
+	from {
+		opacity: 1;
+		transform: scale(1) translateY(0);
+	}
+	to {
+		opacity: 0;
+		transform: scale(0.94) translateY(2px);
+	}
+}

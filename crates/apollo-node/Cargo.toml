@@ -1,0 +1,23 @@
+[package]
+name    = "apollo-node"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "apollo-node"
+path = "src/main.rs"
+
+[dependencies]
+apollo-common      = { path = "../apollo-common" }
+tokio              = { workspace = true }
+serde              = { workspace = true }
+serde_json         = { workspace = true }
+tracing            = { workspace = true }
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+tokio-tungstenite = { version = "0.21", features = ["rustls-tls-native-roots"] }
+futures            = "0.3"
+config             = "0.14"
+rppal              = "0.17"
+thiserror          = "1"
+uuid               = { version = "1", features = ["v4"] }
+chrono             = { version = "0.4", features = ["serde"] }

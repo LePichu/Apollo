@@ -1,0 +1,2 @@
+#!/bin/sh
+/opt/apollo-node/bin/firstboot.sh

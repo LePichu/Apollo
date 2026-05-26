@@ -1,0 +1,32 @@
+[server]
+bind_address = "0.0.0.0"
+port = 8080
+static_dir = "dist/frontend"
+
+[database]
+instance = "apollo"
+dsn = "gel://admin:7WTHPeu8lbWVs2F7ClCKr0Ra@localhost:10700?tls_security=no_host_verification"
+
+[ai]
+base_url = "http://localhost:8081"
+whisper_url = "http://localhost:8082"
+llama_model = "meditron-7b"
+whisper_model = "whisper-medium-en"
+
+[auth]
+jwt_secret = "dev-secret-change-in-production"
+access_ttl_secs = 900
+refresh_ttl_secs = 604800
+
+[nodes]
+stub-node-01 = "stub-node-psk"
+stub-node-02 = "stub-node-psk"
+stub-node-03 = "stub-node-psk"
+stub-node-04 = "stub-node-psk"
+stub-node-05 = "stub-node-psk"
+stub-node-06 = "stub-node-psk"
+
+[alerts]
+inventory_expiry_warn_days = 7
+inventory_low_stock_check_interval_secs = 3600
+coldchain_check_interval_secs = 30

@@ -1,0 +1,26 @@
+#!/sbin/openrc-run
+
+name="apollo-node"
+description="Project Apollo sensor node telemetry agent"
+command="/opt/apollo-node/bin/apollo-node"
+command_background="yes"
+pidfile="/run/apollo-node.pid"
+output_log="/var/log/apollo-node.log"
+error_log="/var/log/apollo-node.err"
+
+environment="RUST_LOG=info"
+
+depend() {
+    need net localmount
+    after bootmisc
+}
+
+start_pre() {
+    if [ ! -x "$command" ]; then
+        eerror "apollo-node binary not found at $command"
+        return 1
+    fi
+    if [ ! -e /dev/i2c-1 ]; then
+        ewarn "/dev/i2c-1 not found — sensor reads will fail until I2C is enabled"
+    fi
+}

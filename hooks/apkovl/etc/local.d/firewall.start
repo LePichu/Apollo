@@ -1,0 +1,14 @@
+#!/bin/sh
+iptables -A INPUT  -m state --state ESTABLISHED,RELATED -j ACCEPT
+iptables -A OUTPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
+iptables -A INPUT  -i lo -j ACCEPT
+iptables -A OUTPUT -o lo -j ACCEPT
+
+SERVER_IP=$(grep 'url' /etc/apollo-node/config.toml | grep -oP '(?<=ws://)[^:]+')
+iptables -A OUTPUT -d "$SERVER_IP" -p tcp --dport 8080 -j ACCEPT
+iptables -A OUTPUT -p udp --dport 53 -j ACCEPT
+iptables -A OUTPUT -p udp --dport 67:68 -j ACCEPT
+
+iptables -P OUTPUT DROP
+iptables -P INPUT  DROP
+iptables -P FORWARD DROP

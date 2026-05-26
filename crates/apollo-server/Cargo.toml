@@ -1,0 +1,31 @@
+[package]
+name    = "apollo-server"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "apollo-server"
+path = "src/main.rs"
+
+[dependencies]
+apollo-common      = { path = "../apollo-common" }
+axum               = { version = "0.7", features = ["ws", "multipart"] }
+tokio              = { workspace = true }
+serde              = { workspace = true }
+serde_json         = { workspace = true }
+tracing            = { workspace = true }
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+tower-http         = { version = "0.5", features = ["fs", "cors"] }
+jsonwebtoken       = "9"
+bcrypt             = "0.15"
+edgedb-tokio       = "0.5"
+edgedb-derive      = "0.5"
+edgedb-protocol    = "0.6"
+reqwest            = { version = "0.12", features = ["json", "multipart", "stream"] }
+config             = "0.14"
+thiserror          = "1"
+anyhow             = "1"
+uuid               = { version = "1", features = ["v4"] }
+chrono             = { version = "0.4", features = ["serde"] }
+tokio-tungstenite = { version = "0.21", features = ["rustls-tls-native-roots"] }
+futures            = "0.3"

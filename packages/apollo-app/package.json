@@ -1,0 +1,29 @@
+{
+	"name": "@apollo/app",
+	"version": "0.1.0",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"dev": "vinxi dev",
+		"build": "vinxi build",
+		"start": "vinxi start"
+	},
+	"dependencies": {
+		"@apollo/ui": "workspace:*",
+		"@carbon/icon-helpers": "^10.75.0",
+		"@carbon/icons": "^11.80.0",
+		"@solidjs/meta": "^0.29.0",
+		"@solidjs/router": "^0.15.0",
+		"@solidjs/start": "^1.0.0",
+		"uplot": "^1.6.31",
+		"vinxi": "^0.5.0"
+	},
+	"devDependencies": {
+		"@tailwindcss/vite": "^4.0.0",
+		"solid-js": "^1.9.12",
+		"tailwindcss": "^4.0.0",
+		"typescript": "^5.0.0",
+		"vite": "^7.3.3",
+		"vite-plugin-solid": "^2.10.0"
+	}
+}

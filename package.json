@@ -1,0 +1,19 @@
+{
+	"name": "apollo",
+	"version": "1.0.0",
+	"private": true,
+	"packageManager": "pnpm@10.20.0",
+	"scripts": {
+		"dev:ui": "pnpm --filter @apollo/ui dev",
+		"build:ui": "pnpm --filter @apollo/ui build",
+		"dev:app": "pnpm --filter @apollo/app dev",
+		"build:app": "pnpm --filter @apollo/app build",
+		"build": "pnpm run build:ui && pnpm run build:app",
+		"fmt": "deno fmt packages/",
+		"fmt:check": "deno fmt --check packages/",
+		"typecheck": "pnpm -r tsc --noEmit"
+	},
+	"devDependencies": {
+		"typescript": "^6.0.3"
+	}
+}

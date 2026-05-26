@@ -1,0 +1,9 @@
+{
+	"fmt": {
+		"useTabs": true,
+		"indentWidth": 4,
+		"semiColons": false,
+		"singleQuote": false
+	},
+	"unstable": ["fmt-component"]
+}

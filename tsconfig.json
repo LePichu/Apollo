@@ -1,0 +1,7 @@
+{
+	"files": [],
+	"references": [
+		{ "path": "./packages/apollo-ui" },
+		{ "path": "./packages/apollo-app" }
+	]
+}

@@ -1,0 +1,7 @@
+auto lo
+iface lo inet loopback
+
+auto wlan0
+iface wlan0 inet dhcp
+    wireless-ssid CHANGEME
+    wireless-psk CHANGEME
